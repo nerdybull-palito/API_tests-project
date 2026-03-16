@@ -1,0 +1,8 @@
+# Create .gitignore and add common Python exclusions
+echo "__pycache__/
+*.py[cod]
+*.env
+.venv/
+venv/
+dist/
+*.egg-info/" > .gitignore
